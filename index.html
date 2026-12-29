@@ -123,7 +123,7 @@
     -webkit-backdrop-filter:blur(24px) saturate(200%);backdrop-filter:blur(24px) saturate(200%);
     border:1px solid rgba(255,255,255,.32);
     box-shadow:inset 0 1px 1px rgba(255,255,255,.55),inset 0 -1px 0 rgba(255,255,255,.14),0 12px 34px rgba(0,0,0,.35)}
-  .chip{position:relative;border-radius:15px;padding:7px 9px;
+  .chip{position:relative;display:inline-block;text-decoration:none;border-radius:15px;padding:7px 9px;
     background:linear-gradient(135deg,rgba(80,240,170,.30),rgba(30,160,110,.20));
     -webkit-backdrop-filter:blur(14px) saturate(180%);backdrop-filter:blur(14px) saturate(180%);
     border:1px solid rgba(255,255,255,.34);font-size:11px;color:#fff;cursor:pointer;
@@ -315,11 +315,11 @@
   </div>
 
   <div class="tags" id="tags">
-    <button class="chip active" type="button">ALL</button>
-    <button class="chip" type="button">SOLANA</button>
-    <button class="chip" type="button">PUMP.FUN</button>
-    <button class="chip" type="button">DUST</button>
-    <button class="chip" type="button">LIVE</button>
+    <a class="chip active" href="https://dexscreener.com/solana/225TDeKRTGF7znrQHmMfey9MkjVkQ85Qf6ppcs7Mpump" target="_blank" rel="noopener noreferrer">ALL</a>
+    <a class="chip" href="https://solscan.io/token/225TDeKRTGF7znrQHmMfey9MkjVkQ85Qf6ppcs7Mpump" target="_blank" rel="noopener noreferrer">SOLANA</a>
+    <a class="chip" href="https://pump.fun/coin/225TDeKRTGF7znrQHmMfey9MkjVkQ85Qf6ppcs7Mpump" target="_blank" rel="noopener noreferrer">PUMP.FUN</a>
+    <a class="chip" href="https://gmgn.ai/sol/token/225TDeKRTGF7znrQHmMfey9MkjVkQ85Qf6ppcs7Mpump" target="_blank" rel="noopener noreferrer">DUST</a>
+    <a class="chip" href="https://solana.fm/address/225TDeKRTGF7znrQHmMfey9MkjVkQ85Qf6ppcs7Mpump" target="_blank" rel="noopener noreferrer">LIVE</a>
   </div>
 
   <div class="list">
@@ -387,10 +387,9 @@
 /* CONFIG — edit the contract address and the data endpoint here. */
 const CONFIG = {
   token: { symbol: '$DUST', name: 'Dust Globe',
-    // PLACEHOLDER — replace with the real Pump.fun (Solana SPL) mint address.
-    contractAddress: 'DustGbe1111111111111111111111111111111111111' },
+    contractAddress: '225TDeKRTGF7znrQHmMfey9MkjVkQ85Qf6ppcs7Mpump' },
   chain: { name: 'Solana', cluster: 'mainnet-beta' },
-  links: { buy: 'https://pump.fun/' },
+  links: { buy: 'https://pump.fun/coin/225TDeKRTGF7znrQHmMfey9MkjVkQ85Qf6ppcs7Mpump' },
   data: { endpoint: null, refreshMs: 15000 }
 };
 

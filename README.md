@@ -26,14 +26,14 @@ Everything editable is in the `CONFIG` block near the top of the script:
 ```js
 const CONFIG = {
   token: { symbol: '$DUST', name: 'Dust Globe',
-    contractAddress: 'DustGbe…1111' },   // PLACEHOLDER — replace with the SPL mint
+    contractAddress: '225TDeKRTGF7znrQHmMfey9MkjVkQ85Qf6ppcs7Mpump' },
   chain: { name: 'Solana', cluster: 'mainnet-beta' },
-  links: { buy: 'https://pump.fun/' },
+  links: { buy: 'https://pump.fun/coin/225TDeKRTGF7znrQHmMfey9MkjVkQ85Qf6ppcs7Mpump' },
   data:  { endpoint: null, refreshMs: 15000 }
 };
 ```
 
-The contract address is a placeholder. No keys or secrets belong in this file.
+The contract address is live. No keys or secrets belong in this file.
 
 ## Going live with data
 
@@ -67,6 +67,6 @@ three.js r150 (pinned UMD, loaded from jsDelivr) renders a **painted, iridescent
 - Each particle also stores a scattered **dust-cloud** position (loose spiral arms). Scroll progress (`uProgress`) interpolates cloud → sphere with per-particle stagger and swirl, while the camera dollies from `z 7.6` to `5.6`. At progress 0 the field is a wide nebula; at 1 it is the full globe.
 - **No simulation, no render targets, no pointer interaction.** Only rotation plus the scroll-driven gather.
 - `prefers-reduced-motion` renders static frames and jumps scroll progress instead of easing. The loop is capped at ~30 fps and pixel ratio at 1.5.
-- "Spin the globe" adds a brief rotation boost; Copy opens a toast. Buy toasts and opens `CONFIG.links.buy` — set it to the $DUST token page on Pump.fun when listed (currently https://pump.fun/).
+- "Spin the globe" adds a brief rotation boost; Copy opens a toast. Buy toasts and opens `CONFIG.links.buy` — currently the $DUST coin page on Pump.fun.
 
 If three.js or WebGL2 is unavailable, the UI still renders on black rather than breaking.

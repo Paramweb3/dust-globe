@@ -53,6 +53,12 @@
   .hud-right{position:absolute;top:24px;right:24px;display:flex;align-items:center;gap:14px}
   .chain-pill{font-size:9px;letter-spacing:.18em;color:var(--muted);border:1px solid var(--line);
     padding:6px 10px;border-radius:99px;background:rgba(2,10,7,.4);backdrop-filter:blur(10px)}
+  .x-link{pointer-events:auto;display:grid;place-items:center;width:34px;height:34px;border-radius:50%;
+    border:1px solid var(--line);background:rgba(2,10,7,.45);color:#fff;text-decoration:none;
+    -webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);
+    transition:border-color .3s,background .3s,transform .3s,color .3s}
+  .x-link:hover{border-color:rgba(255,255,255,.65);background:rgba(255,255,255,.08);color:var(--accent);transform:translateY(-1px)}
+  .x-link svg{width:14px;height:14px;display:block;fill:currentColor}
   .counter{width:40px;height:40px;border-radius:50%;border:1px solid var(--line);
     background:rgba(2,10,7,.55);display:grid;place-items:center;font-size:12px;color:#fff;
     backdrop-filter:blur(10px)}
@@ -281,6 +287,9 @@
     <div><div class="brand-name">$DUST</div><div class="brand-sub">DUST GLOBE</div></div>
   </div>
   <div class="hud-right blend">
+    <a class="x-link" href="https://x.com/itsdustglobe" target="_blank" rel="noopener noreferrer" aria-label="Dust Globe on X — @itsdustglobe" title="@itsdustglobe on X">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+    </a>
     <div class="chain-pill">SOLANA · PUMP.FUN</div>
     <div class="counter" id="chapterNum">01</div>
   </div>
